@@ -44,8 +44,8 @@ O usuário precisa:
 - Rotas:
   - POST /register — cria novo usuário
   - POST /login — autentica usuário
-  - GET /me — retorna dados do usuário logado
-  - PATCH /me — atualiza nome/email do usuário
+  - GET /user — retorna dados do usuário logado
+  - PATCH /user — atualiza nome/email do usuário
   - GET /messages — retorna histórico do usuário logado
   - POST /message — envia nova mensagem e retorna resposta da IA
 - Validação de entrada e saída com Zod
@@ -84,8 +84,8 @@ A IA pode responder com algo simples, por exemplo:
 | Organização do código | 6 |
 | Validação e tratamento de erros | 7 |
 | Uso correto do TypeScript e do Prisma | 8 |
-| Funcionalidade completa (chat, login, perfil) | 9 |
-| Layout funcional com Tailwind | 10 |
+| Comunicação via API com alguma LLM | 9 |
+| Layout agradável e responsivo com Tailwind | 10 |
 | Explicação do projeto e funcionalidades | 10 |
 
 ### Desafios Bônus
@@ -96,7 +96,7 @@ A IA pode responder com algo simples, por exemplo:
 | Implementar tema claro e escuro | 1 |
 | Utilizar componentes ShadcnUI | 2 |
 | Landing page apresentando o "produto" | 3 |
-| Se comunicar via API com alguma LLM | 4 |
+| Utilizar alguma lib de componentes disponível no directory do ShadcnUI | 4 |
 | Permitir que um usuário possua vários chats | 5 |
 
 ---
